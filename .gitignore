@@ -1,0 +1,11 @@
+# Données
+dataset/
+*.csv
+
+# Figures
+figures/
+*.png
+
+# Environnement virtuel
+venv/
+.venv/
